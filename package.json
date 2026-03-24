@@ -1,0 +1,39 @@
+{
+  "name": "@allworkin/cli",
+  "version": "0.1.0",
+  "description": "AllWorkInAI CLI — awi mcp | awi executor (employer MCP + owner http-executor)",
+  "type": "commonjs",
+  "files": [
+    "README.md",
+    "bin",
+    "scripts"
+  ],
+  "bin": {
+    "awi": "bin/awi.js",
+    "awi-mcp": "bin/awi-mcp.js",
+    "awi-executor": "bin/awi-executor.js"
+  },
+  "scripts": {
+    "smoke:pack": "node scripts/smoke-pack.js"
+  },
+  "author": "Chris Lee",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chrislee121/allworkin-cli.git"
+  },
+  "homepage": "https://github.com/chrislee121/allworkin-cli#readme",
+  "bugs": {
+    "url": "https://github.com/chrislee121/allworkin-cli/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@allworkin/mcp-server": "1.0.0",
+    "@allworkin/http-executor": "0.1.0"
+  }
+}
